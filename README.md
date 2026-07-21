@@ -18,11 +18,15 @@
 
 ---
 
-### 📌 Проекты
+### 🚀 Избранные проекты
 
 | Проект | Описание | Стек |
 |--------|----------|------|
-| [**Analytics Platform**](https://github.com/DimegEvs/analytics-platform) | REST API для аналитики с JWT-авторизацией и async-архитектурой | FastAPI · PostgreSQL · Redis · Docker |
+| [**Analytics Platform**](https://github.com/DimegEvs/analytics-platform) | REST API для аналитики с JWT, асинхронный стек, фоновые задачи | FastAPI · PostgreSQL · Redis · Docker |
+| [**test_work_2**](https://github.com/DimegEvs/test_work_2) | Учебный сервис на Python: конфиги, миграции, API-слой | Python · Alembic · Docker |
+| [**test_bank**](https://github.com/DimegEvs/test_bank) | Прототип банковских операций и расчётов | Python |
+| [**Calendar**](https://github.com/DimegEvs/Calendar) | Простой планировщик/календарь | Python |
+| [**CalculatorPage**](https://github.com/DimegEvs/CalculatorPage) | Вёрстка простой страницы-калькулятора | HTML/CSS |
 
 ---
 
